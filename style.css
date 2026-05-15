@@ -1,0 +1,354 @@
+/* WalkTech Computer Services - Main Stylesheet */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Roboto, sans-serif;
+}
+
+body {
+    background-color: #28c590;
+    color: #3564f3;
+    line-height: 1.6;
+    scroll-behavior: smooth;
+}
+
+/* ================= NAVBAR ================= */
+.navbar {
+    background: #010a0f;
+    padding: 1rem 2rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 5px 15px rgb(252, 249, 249);
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo img {
+    width: 70px;
+    height: 70px;
+    object-fit: contain;
+}
+
+.logo h1 {
+    color: white;
+    font-size: 1.6rem;
+}
+
+.logo span {
+    color: #4ecdc4;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 1.5rem;
+    flex-wrap: wrap;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: white;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: #4ecdc4;
+}
+
+.login-btn {
+    background: #4ecdc4;
+    padding: 8px 16px;
+    border-radius: 30px;
+    color: #0b2b3d !important;
+}
+
+.login-btn:hover {
+    background: #ffb347;
+}
+
+/* ================= HERO ================= */
+.hero {
+    background: linear-gradient(rgba(11,43,61,0.75), rgba(19,62,78,0.75)),
+                url('images/homebg.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    min-height: 90vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 3rem;
+    color: white;
+}
+
+.hero h2 {
+    font-size: 3rem;
+    margin-bottom: 1rem;
+}
+
+.hero p {
+    max-width: 750px;
+    font-size: 1.2rem;
+    margin-bottom: 2rem;
+}
+
+.btn {
+    background: #4ecdc4;
+    color: #0b2b3d;
+    padding: 14px 28px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #ffb347;
+    transform: scale(1.05);
+}
+
+/* ================= CONTAINER ================= */
+.container {
+    max-width: 1300px;
+    margin: auto;
+    padding: 2rem;
+}
+
+section {
+    margin-bottom: 4rem;
+}
+
+.section-title {
+    font-size: 2rem;
+    margin-bottom: 2rem;
+    border-left: 6px solid #43d8bb;
+    padding-left: 1rem;
+}
+
+/* ================= SERVICES ================= */
+
+/* Services page background */
+.services-page {
+    background: linear-gradient(rgba(11,43,61,0.75), rgba(19,62,78,0.75)),
+                url('images/servicebg.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    min-height: 100vh;
+}
+
+/* Services grid layout */
+.services-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 2rem;
+    padding: 2rem;
+}
+
+/* Service cards */
+.service-card {
+    background: rgba(255, 255, 255, 0.95);
+    border-radius: 20px;
+    padding: 2rem;
+    text-align: center;
+    box-shadow: 0 10px 18px rgba(0,0,0,0.08);
+    transition: 0.3s ease;
+}
+
+.service-card:hover {
+    transform: translateY(-8px);
+}
+
+/* Icons inside cards */
+.service-card i {
+    font-size: 2.5rem;
+    color: #f80707;
+    margin-bottom: 1rem;
+}
+
+/* ================= PORTFOLIO ================= */
+.portfolio-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px,1fr));
+    gap: 1.5rem;
+}
+
+.portfolio-item {
+    background: white;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.05);
+    transition: 0.3s;
+}
+
+.portfolio-item:hover {
+    transform: translateY(-5px);
+}
+
+.portfolio-img img {
+    width: 100%;
+    height: 160px;
+    object-fit: cover;
+    display: block;
+}
+
+.portfolio-info {
+    padding: 1rem;
+}
+
+/* ================= RECENT PROJECTS ================= */
+.recent-projects {
+    margin-top: 3rem;
+}
+
+.project {
+    background: white;
+    padding: 2rem;
+    margin-bottom: 1.5rem;
+    border-radius: 18px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.05);
+    transition: 0.3s ease;
+}
+
+.project:hover {
+    transform: translateY(-5px);
+}
+
+.project h3 {
+    color: #0b2b3d;
+    margin-bottom: 1rem;
+    font-size: 1.3rem;
+}
+
+.project p {
+    color: #4a5b6e;
+    line-height: 1.7;
+    margin-bottom: 0.8rem;
+}
+
+/* ================= FAQ ================= */
+.faq-item {
+    background: white;
+    border-radius: 15px;
+    margin-bottom: 1rem;
+    overflow: hidden;
+}
+
+.faq-question {
+    padding: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.faq-answer {
+    padding: 1rem;
+    display: none;
+}
+
+/* ================= ABOUT ================= */
+.about-content {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2rem;
+    background: white;
+    padding: 2rem;
+    border-radius: 20px;
+}
+
+.about-highlight {
+    background: #eef9fc;
+    padding: 1.5rem;
+    border-radius: 20px;
+}
+
+/* ================= CONTACT ================= */
+.contact-wrapper {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2rem;
+    background: white;
+    padding: 2rem;
+    border-radius: 20px;
+}
+
+input,
+textarea {
+    width: 100%;
+    padding: 1rem;
+    border-radius: 12px;
+    border: 1px solid #ccc;
+    margin-bottom: 1rem;
+}
+
+button[type="submit"] {
+    background: #0b2b3d;
+    color: white;
+    border: none;
+    padding: 12px 24px;
+    border-radius: 30px;
+    cursor: pointer;
+}
+
+/* ================= MODAL ================= */
+.modal {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,0.6);
+    justify-content: center;
+    align-items: center;
+}
+
+.modal-content {
+    background: white;
+    padding: 2rem;
+    border-radius: 20px;
+    width: 90%;
+    max-width: 400px;
+    text-align: center;
+}
+
+.close-modal {
+    float: right;
+    font-size: 1.5rem;
+    cursor: pointer;
+}
+
+/* ================= FOOTER ================= */
+footer {
+    background: #0b2b3d;
+    color: white;
+    text-align: center;
+    padding: 2rem;
+}
+
+/* ================= MOBILE ================= */
+@media (max-width: 780px) {
+    .navbar {
+        flex-direction: column;
+        gap: 1rem;
+    }
+
+    .hero h2 {
+        font-size: 2rem;
+    }
+
+    .hero p {
+        font-size: 1rem;
+    }
+}

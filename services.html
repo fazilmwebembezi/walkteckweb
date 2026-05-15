@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WalkTech | Our Services</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+
+<body class="services-page">
+
+    <!-- NAVBAR -->
+    <nav class="navbar">
+        <div class="logo">
+            <img src="images/logo.jpeg" alt="WalkTech Logo">
+            <h1><span>Computer Services</span></h1>
+        </div>
+
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="portfolio.html">Portfolio</a></li>
+            <li><a href="faq.html">FAQ</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li>
+                <a href="#" id="openLoginModalBtn" class="login-btn">
+                    <i class="fas fa-user-circle"></i> Login
+                </a>
+            </li>
+        </ul>
+    </nav>
+
+    <!-- MAIN CONTENT -->
+    <div class="container">
+
+        <h2 class="section-title">
+            <i class="fas fa-tools"></i> Our Computer Repair Services
+        </h2>
+
+        <div class="services-grid">
+
+            <div class="service-card">
+                <i class="fas fa-microchip"></i>
+                <h3>Hardware Repair</h3>
+                <p>Screen, motherboard, keyboard, battery replacement and full diagnostics for all laptop and desktop issues.</p>
+            </div>
+
+            <div class="service-card">
+                <i class="fas fa-cogs"></i>
+                <h3>Software Solutions</h3>
+                <p>Operating system installation, virus removal, driver updates, and full system optimization for smooth performance.</p>
+            </div>
+
+            <div class="service-card">
+                <i class="fas fa-database"></i>
+                <h3>Data Recovery</h3>
+                <p>Recovery of lost, deleted, or corrupted files from damaged hard drives, SSDs, and USB storage devices.</p>
+            </div>
+
+            <div class="service-card">
+                <i class="fas fa-network-wired"></i>
+                <h3>Networking Setup</h3>
+                <p>Professional WiFi installation, office networking, printer sharing, and secure internet configuration.</p>
+            </div>
+
+            <div class="service-card">
+                <i class="fas fa-shield-alt"></i>
+                <h3>IT Support</h3>
+                <p>On-site and remote IT support, maintenance contracts, troubleshooting, and system monitoring services.</p>
+            </div>
+
+            <div class="service-card">
+                <i class="fas fa-memory"></i>
+                <h3>System Upgrades</h3>
+                <p>RAM upgrades, SSD installation, system cleaning, and performance enhancement for faster computing.</p>
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- LOGIN MODAL -->
+    <div id="loginModal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+
+            <i class="fas fa-user-lock" style="font-size: 2.5rem;"></i>
+            <h3>Customer Login</h3>
+
+            <form id="loginFormModal">
+                <input type="text" id="loginUsername" placeholder="Email" required>
+                <input type="password" id="loginPassword" placeholder="Password" required>
+                <button type="submit" class="btn">Login</button>
+            </form>
+
+            <div class="demo-note">Demo: any credentials</div>
+        </div>
+    </div>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>&copy; 2025 WalkTech — Quality Repairs</p>
+    </footer>
+
+</body>
+</html>

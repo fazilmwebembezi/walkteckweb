@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WalkTech | Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+
+<body>
+
+<!-- NAVIGATION -->
+<nav class="navbar">
+    <div class="logo">
+        <img src="images/logo.jpeg" alt="WalkTech Logo">
+        <h1><span>Services</span></h1>
+    </div>
+
+    <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="portfolio.html">Portfolio</a></li>
+        <li><a href="faq.html">FAQ</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="#" id="openLoginModalBtn" class="login-btn">
+            <i class="fas fa-user-circle"></i> Login
+        </a></li>
+    </ul>
+</nav>
+
+<!-- MAIN CONTENT -->
+<div class="container">
+
+    <!-- PORTFOLIO GRID -->
+    <h2 class="section-title"><i class="fas fa-briefcase"></i> Portfolio Gallery</h2>
+
+    <div class="portfolio-grid">
+
+        <div class="portfolio-item">
+            <div class="portfolio-img">
+                <img src="images/portf.jpg" alt="Laptop Motherboard Repair">
+            </div>
+            <div class="portfolio-info">
+                <h4>Laptop Motherboard Repair</h4>
+                <p>Dell XPS - full revival + SSD upgrade</p>
+            </div>
+        </div>
+
+        <div class="portfolio-item">
+            <div class="portfolio-img">
+                <img src="images/virusremoval.jpg" alt="Virus Removal and Optimization">
+            </div>
+            <div class="portfolio-info">
+                <h4>Virus Removal & Optimization</h4>
+                <p>University lab 20+ computers cleaned</p>
+            </div>
+        </div>
+
+        <div class="portfolio-item">
+            <div class="portfolio-img">
+                <img src="images/ITschool.jpg" alt="School IT Infrastructure">
+            </div>
+            <div class="portfolio-info">
+                <h4>School IT Infrastructure</h4>
+                <p>Network setup for 30 systems</p>
+            </div>
+        </div>
+
+        <div class="portfolio-item">
+            <div class="portfolio-img">
+                <img src="images/datarecovery.jpg" alt="Data Recovery Success">
+            </div>
+            <div class="portfolio-info">
+                <h4>Data Recovery Success</h4>
+                <p>Recovered accounting files for firm</p>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- RECENT PROJECTS SECTION (DETAILED) -->
+    <section class="recent-projects">
+
+        <h2 class="section-title">Recent Projects</h2>
+
+        <div class="project">
+            <h3>Laptop Motherboard Repair – Dell XPS Recovery</h3>
+            <p>
+                One of our most challenging and successful repairs involved a Dell XPS laptop that had completely stopped powering on due to a damaged motherboard. After a detailed diagnostic process, we identified faulty power components and carefully repaired the board at component level.
+            </p>
+            <p>
+                After restoring the hardware, we upgraded the system with a fast SSD, which significantly improved performance, boot time, and overall responsiveness. The laptop went from completely unusable to a high-speed working machine, giving the client a performance boost of over 60%.
+            </p>
+        </div>
+
+        <div class="project">
+            <h3>Virus Removal & Optimization – University Lab Cleanup</h3>
+            <p>
+                We were assigned to clean and restore over 20 computers in a university lab that were heavily infected with viruses and malware. The systems were slow, unstable, and frequently crashing, affecting student work.
+            </p>
+            <p>
+                Our team performed full virus removal, system repairs, and optimization of startup programs. After cleaning, all computers were restored to smooth performance, improved security, and faster processing speeds.
+            </p>
+        </div>
+
+        <div class="project">
+            <h3>School IT Infrastructure Setup – Network Installation</h3>
+            <p>
+                We designed and installed a complete IT network for a school computer lab with 30 systems. This included structured cabling, router configuration, and secure internet sharing across all machines.
+            </p>
+            <p>
+                The system was built to support learning activities efficiently while ensuring stable connectivity and security. The result was a reliable and scalable network environment for both students and teachers.
+            </p>
+        </div>
+
+        <div class="project">
+            <h3>Data Recovery Success – Business Accounting Files</h3>
+            <p>
+                A local business approached us after losing critical accounting files due to a hard drive failure. The data was essential for financial reporting and daily operations.
+            </p>
+            <p>
+                Using advanced recovery tools, we successfully retrieved most of the lost data and restored it into usable formats. This helped the business continue operations without major disruption or financial loss.
+            </p>
+        </div>
+
+    </section>
+
+</div>
+
+<!-- LOGIN MODAL -->
+<div id="loginModal" class="modal">
+    <div class="modal-content">
+        <span class="close-modal">&times;</span>
+        <i class="fas fa-user-lock" style="font-size: 2.5rem;"></i>
+        <h3>Login</h3>
+
+        <form id="loginFormModal">
+            <input type="text" placeholder="Email" required>
+            <input type="password" required>
+            <button type="submit" class="btn">Login</button>
+        </form>
+
+        <div class="demo-note">Demo access</div>
+    </div>
+</div>
+
+<!-- FOOTER -->
+<footer>
+    <p>&copy; 2025 WalkTech | Portfolio Showcase</p>
+</footer>
+
+
+</body>
+</html>
